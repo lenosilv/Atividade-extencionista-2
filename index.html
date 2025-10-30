@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tutorial do MeuApp</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color:#000000;
+      padding: 30px;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .menu {
+      margin-top: 20px;
+    }
+    .menu button {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      font-size: 16px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .menu button:hover {
+      background-color: #2980b9;
+    }
+    .conteudo {
+      margin-top: 30px;
+      padding: 20px;
+      background-color:#c2b6b6;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .imagem-final {
+      display: block;
+      margin: 40px auto 0;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📘 Tutorial do MeuApp</h1>
+
+  <div class="menu">
+    <button onclick="mostrarPasso(1)">1. O que é o aplicativo?</button>
+    <button onclick="mostrarPasso(2)">2. Como instalar?</button>
+    <button onclick="mostrarPasso(3)">3. Como usar as principais funções?</button>
+    <button onclick="mostrarPasso(4)">4. Dicas e truques</button>
+    <button onclick="sair()">5. Sair</button>
+  </div>
+
+  <div class="conteudo" id="conteudo">
+    <p>Escolha uma opção do menu acima para começar.</p>
+  </div>
+
+    <script>
+    function mostrarPasso(passo) {
+      let conteudo = document.getElementById("conteudo");
+      switch(passo) {
+        case 1:
+          conteudo.innerHTML = `
+            <h2>📌 O que é o aplicativo?</h2>
+            <p>Este aplicativo serve para ajudar você a organizar suas tarefas diárias.</p>
+          `;
+          break;
+        case 2:
+          conteudo.innerHTML = `
+            <h2>⚙️ Como instalar?</h2>
+            <ol>
+              <li>Baixe o instalador do site oficial.</li>
+              <li>Clique em 'Avançar' até finalizar.</li>
+              <li>Abra o aplicativo pelo atalho criado.</li>
+            </ol>
+          `;
+          break;
+        case 3:
+          conteudo.innerHTML = `
+            <h2>🛠️ Como usar as principais funções?</h2>
+            <ul>
+              <li>Clique em '+ Nova tarefa' para adicionar uma atividade.</li>
+              <li>Use 'Concluir' para marcar tarefas finalizadas.</li>
+              <li>Use 'Editar' para alterar informações de uma tarefa.</li>
+            </ul>
+          `;
+          break;
+        case 4:
+          conteudo.innerHTML = `
+            <h2>💡 Dicas e truques</h2>
+<ul>
+  <li><strong>Crie listas de transmissão</strong> para enviar promoções e novidades aos seus clientes sem precisar criar grupos.</li>
+  <li><strong>Use fotos e vídeos reais</strong> dos seus produtos para transmitir confiança e mostrar a qualidade da produção local.</li>
+  <li><strong>Responda rapidamente</strong> às mensagens — clientes valorizam atenção e rapidez no atendimento.</li>
+  <li><strong>Organize os contactos</strong> com etiquetas (ex: “clientes fiéis”, “novos interessados”, “entregas pendentes”).</li>
+  <li><strong>Partilhe histórias</strong> — mostre o dia-a-dia na lavoura ou no mercado, aproximando o cliente do produtor.</li>
+  <li><strong>Use o WhatsApp Business</strong> para criar um catálogo com preços, horários e localização da sua produção.</li>
+</ul>
+          `;
+          break;
+      }
+    }
+
+    function sair() {
+      let conteudo = document.getElementById("conteudo");
+      conteudo.innerHTML = `<p>👋 Saindo do tutorial. Até mais!</p>`;
+    }
+  </script>
+
+</body>
+</html>
